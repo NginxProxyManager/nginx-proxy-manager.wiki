@@ -1,5 +1,3 @@
-## Installation and Configuration
-
 There's a few ways to configure this app depending on:
 
 - Whether you use `docker-compose` or vanilla docker
